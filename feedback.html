@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Feedback Form</title>
+</head>
+<body>
+
+    <h2>My Feedback Form</h2>
+
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="fullname" placeholder="Enter your name" minlength="3" maxlength="50" required>
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        <br><br>
+
+        <p>How satisfied are you with my webpage?</p>
+
+        <input type="radio" id="very" name="rating" value="very-satisfied" required>
+        <label for="very">Very Satisfied</label><br>
+
+        <input type="radio" id="satisfied" name="rating" value="satisfied">
+        <label for="satisfied">Satisfied</label><br>
+
+        <input type="radio" id="neutral" name="rating" value="neutral">
+        <label for="neutral">Neutral</label><br>
+
+        <input type="radio" id="unsatisfied" name="rating" value="unsatisfied">
+        <label for="unsatisfied">Unsatisfied</label>
+        <br><br>
+
+        <p>What are your interests?</p>
+
+        <input type="checkbox" id="web" name="interests" value="web-development">
+        <label for="web">Web Development</label><br>
+
+        <input type="checkbox" id="mobile" name="interests" value="mobile-development">
+        <label for="mobile">Mobile Development</label><br>
+
+        <input type="checkbox" id="ai" name="interests" value="ai-machine-learning">
+        <label for="ai">AI &amp; Machine Learning</label>
+        <br><br>
+
+        <label for="country">Select Your Country:</label>
+
+        <select id="country" name="country" required>
+            <option value="">Choose your country</option>
+            <option value="nepal">Nepal</option>
+            <option value="india">India</option>
+            <option value="usa">United States</option>
+            <option value="uk">United Kingdom</option>
+        </select>
+        <br><br>
+
+        <label for="feedback">Write your feedback here:</label><br>
+
+        <textarea id="feedback" name="feedback" rows="4" cols="40" placeholder="Enter your feedback" minlength="10" maxlength="500" required></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <br>
+    <a href="index.html">Home</a>
+
+</body>
+</html>

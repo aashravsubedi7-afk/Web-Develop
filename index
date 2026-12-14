@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+</head>
+<body>
+
+    <h1>Welcome to My First Webpage</h1>
+
+    <<p>Hello! My name is Aashrav Subedi. I am a university student who enjoys discovering new things and developing my skills. I have a strong interest in <strong>computers and cybersecurity</strong>. I hope to build a successful career in the <em>cybersecurity industry</em>.</p>
+
+    <h2>Things I Enjoy Doing</h2>
+    <ol>
+        <li>Traveling </li>
+        <li>Playing Sports</li>
+        <li>Learning computer programming</li>
+    </ol>
+
+    <h2>Foods I Like</h2>
+    <ul>
+        <li>Pizza</li>
+        <li>Momo</li>
+        <li>Burger</li>
+    </ul>
+
+    <p>My favorite thing about technology is that there is always something new to learn.</p>
+
+    <p>I believe that <u>continuous learning</u> is important for personal and professional growth.</p>
+
+    <h2>Explore My Website</h2>
+
+    <p><a href="about.html">Learn More About Me</a></p>
+
+    <p><a href="feedback.html">Share Your Feedback</a></p>
+
+</body>
+</html>
+
